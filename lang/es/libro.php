@@ -1,0 +1,20 @@
+<?php
+return [
+    'created' => 'El libro fue cread exitosamente.',
+    'deleted' => 'El libro fue eliminado exitosamente.',
+    'updated' => 'El libro fue actualizado exitosamente.',
+    'error' => 'No se puede eliminar: El libro forma parte de un pedido.',
+    'create' => 'Nuevo libro',
+    'edit' => 'Editar ',
+    'view' => 'ver',
+    'delete' => 'Borrar',
+    'back' => 'Volver',
+    'data' => 'Actualizar datos',
+    'cancel' => 'Cancelar',
+    'details' => 'Detalles del libro',
+    'category' => 'Categoria',
+    'authors' => 'Autores',
+    'title' => 'Titulo',
+    'book' => 'Libros',
+    'actions' => 'Acciones', 
+];

@@ -1,0 +1,20 @@
+<?php
+return [
+    'created' => 'The book was created successfully.',
+    'deleted' => 'The book was deleted successfully.',
+    'updated' => 'The book was updated successfully',
+    'error' => 'Cannot be deleted: The book is part of an order.',
+    'create' => 'New book',
+    'edit' => 'Edit ',
+    'view' => 'View',
+    'delete' => 'Delete',
+    'back' => 'Back',
+    'data' => 'Update data',
+    'cancel' => 'Cancel',
+    'details' => 'Book details',
+    'category' => 'Category',
+    'authors' => 'Authors',
+    'title' => 'Title',
+    'book' => 'Books',
+    'actions' => 'Actions',
+];
